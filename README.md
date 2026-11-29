@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Eager** (Hevesli, istekli)
+# 🎯 Günün Kelimesi: **Adopt** (Benimsemek, evlat edinmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-11-28)
-* **Kelime:** **Eager**
-* **Anlamı:** Hevesli, istekli
-* **Örnek Cümle:** *The young software developers were eager to learn new technologies.*
+### 📝 Kelime Detayları (2026-11-29)
+* **Kelime:** **Adopt**
+* **Anlamı:** Benimsemek, evlat edinmek
+* **Örnek Cümle:** *The company decided to adopt a new approach to marketing.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
