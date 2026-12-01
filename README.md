@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Compel** (Zorlamak, mecbur etmek)
+# 🎯 Günün Kelimesi: **Adopt** (Benimsemek, evlat edinmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-11-30)
-* **Kelime:** **Compel**
-* **Anlamı:** Zorlamak, mecbur etmek
-* **Örnek Cümle:** *The bad economic situation will compel the company to cut costs.*
+### 📝 Kelime Detayları (2026-12-01)
+* **Kelime:** **Adopt**
+* **Anlamı:** Benimsemek, evlat edinmek
+* **Örnek Cümle:** *The company decided to adopt a new approach to marketing.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
