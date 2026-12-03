@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Adopt** (Benimsemek, evlat edinmek)
+# 🎯 Günün Kelimesi: **Deficient** (Eksik, yetersiz)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-01)
-* **Kelime:** **Adopt**
-* **Anlamı:** Benimsemek, evlat edinmek
-* **Örnek Cümle:** *The company decided to adopt a new approach to marketing.*
+### 📝 Kelime Detayları (2026-12-03)
+* **Kelime:** **Deficient**
+* **Anlamı:** Eksik, yetersiz
+* **Örnek Cümle:** *A diet deficient in calcium can lead to weak bones.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
