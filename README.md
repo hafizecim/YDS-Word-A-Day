@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Decline** (Reddetmek, azalmak, düşüş)
+# 🎯 Günün Kelimesi: **Abundant** (Bol, bereketli)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-04)
-* **Kelime:** **Decline**
-* **Anlamı:** Reddetmek, azalmak, düşüş
-* **Örnek Cümle:** *The number of tourists visiting the city has begun to decline.*
+### 📝 Kelime Detayları (2026-12-05)
+* **Kelime:** **Abundant**
+* **Anlamı:** Bol, bereketli
+* **Örnek Cümle:** *The region is famous for its abundant natural resources.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
