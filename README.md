@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Abundant** (Bol, bereketli)
+# 🎯 Günün Kelimesi: **Barren** (Çorak, verimsiz, kısır)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-05)
-* **Kelime:** **Abundant**
-* **Anlamı:** Bol, bereketli
-* **Örnek Cümle:** *The region is famous for its abundant natural resources.*
+### 📝 Kelime Detayları (2026-12-06)
+* **Kelime:** **Barren**
+* **Anlamı:** Çorak, verimsiz, kısır
+* **Örnek Cümle:** *Few plants can grow in the barren soil of the desert.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
