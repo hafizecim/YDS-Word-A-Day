@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Arbitrary** (Keyfi, rastgele)
+# 🎯 Günün Kelimesi: **Attribute** (Atfetmek, bağlamak, dayandırmak)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-07)
-* **Kelime:** **Arbitrary**
-* **Anlamı:** Keyfi, rastgele
-* **Örnek Cümle:** *The teacher's decision to cancel the test seemed completely arbitrary.*
+### 📝 Kelime Detayları (2026-12-08)
+* **Kelime:** **Attribute**
+* **Anlamı:** Atfetmek, bağlamak, dayandırmak
+* **Örnek Cümle:** *Scientists attribute the rise in global temperatures to pollution.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
