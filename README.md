@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Attribute** (Atfetmek, bağlamak, dayandırmak)
+# 🎯 Günün Kelimesi: **Deficient** (Eksik, yetersiz)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-08)
-* **Kelime:** **Attribute**
-* **Anlamı:** Atfetmek, bağlamak, dayandırmak
-* **Örnek Cümle:** *Scientists attribute the rise in global temperatures to pollution.*
+### 📝 Kelime Detayları (2026-12-09)
+* **Kelime:** **Deficient**
+* **Anlamı:** Eksik, yetersiz
+* **Örnek Cümle:** *A diet deficient in calcium can lead to weak bones.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
