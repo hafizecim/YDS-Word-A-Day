@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Deficient** (Eksik, yetersiz)
+# 🎯 Günün Kelimesi: **Compel** (Zorlamak, mecbur etmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-09)
-* **Kelime:** **Deficient**
-* **Anlamı:** Eksik, yetersiz
-* **Örnek Cümle:** *A diet deficient in calcium can lead to weak bones.*
+### 📝 Kelime Detayları (2026-12-10)
+* **Kelime:** **Compel**
+* **Anlamı:** Zorlamak, mecbur etmek
+* **Örnek Cümle:** *The bad economic situation will compel the company to cut costs.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
