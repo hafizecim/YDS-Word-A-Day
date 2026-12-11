@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Compel** (Zorlamak, mecbur etmek)
+# 🎯 Günün Kelimesi: **Disaster** (Felaket, afet)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-10)
-* **Kelime:** **Compel**
-* **Anlamı:** Zorlamak, mecbur etmek
-* **Örnek Cümle:** *The bad economic situation will compel the company to cut costs.*
+### 📝 Kelime Detayları (2026-12-11)
+* **Kelime:** **Disaster**
+* **Anlamı:** Felaket, afet
+* **Örnek Cümle:** *The flooding was the worst natural disaster in the country's history.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
