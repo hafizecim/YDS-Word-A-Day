@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Breakthrough** (Büyük buluş, önemli ilerleme)
+# 🎯 Günün Kelimesi: **Annihilate** (Yok etmek, imha etmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-12)
-* **Kelime:** **Breakthrough**
-* **Anlamı:** Büyük buluş, önemli ilerleme
-* **Örnek Cümle:** *Researchers made a major breakthrough in cancer treatment last year.*
+### 📝 Kelime Detayları (2026-12-13)
+* **Kelime:** **Annihilate**
+* **Anlamı:** Yok etmek, imha etmek
+* **Örnek Cümle:** *The nuclear bomb has the potential to annihilate entire cities.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
