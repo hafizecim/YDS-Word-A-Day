@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Annihilate** (Yok etmek, imha etmek)
+# 🎯 Günün Kelimesi: **Eager** (Hevesli, istekli)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-13)
-* **Kelime:** **Annihilate**
-* **Anlamı:** Yok etmek, imha etmek
-* **Örnek Cümle:** *The nuclear bomb has the potential to annihilate entire cities.*
+### 📝 Kelime Detayları (2026-12-14)
+* **Kelime:** **Eager**
+* **Anlamı:** Hevesli, istekli
+* **Örnek Cümle:** *The young software developers were eager to learn new technologies.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
