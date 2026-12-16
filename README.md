@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Eager** (Hevesli, istekli)
+# 🎯 Günün Kelimesi: **Decline** (Reddetmek, azalmak, düşüş)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-14)
-* **Kelime:** **Eager**
-* **Anlamı:** Hevesli, istekli
-* **Örnek Cümle:** *The young software developers were eager to learn new technologies.*
+### 📝 Kelime Detayları (2026-12-16)
+* **Kelime:** **Decline**
+* **Anlamı:** Reddetmek, azalmak, düşüş
+* **Örnek Cümle:** *The number of tourists visiting the city has begun to decline.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
