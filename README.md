@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Arbitrary** (Keyfi, rastgele)
+# 🎯 Günün Kelimesi: **Breakthrough** (Büyük buluş, önemli ilerleme)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-16)
-* **Kelime:** **Arbitrary**
-* **Anlamı:** Keyfi, rastgele
-* **Örnek Cümle:** *The teacher's decision to cancel the test seemed completely arbitrary.*
+### 📝 Kelime Detayları (2026-12-17)
+* **Kelime:** **Breakthrough**
+* **Anlamı:** Büyük buluş, önemli ilerleme
+* **Örnek Cümle:** *Researchers made a major breakthrough in cancer treatment last year.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
