@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Breakthrough** (Büyük buluş, önemli ilerleme)
+# 🎯 Günün Kelimesi: **Discipline** (Disiplin, hizaya getirmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-17)
-* **Kelime:** **Breakthrough**
-* **Anlamı:** Büyük buluş, önemli ilerleme
-* **Örnek Cümle:** *Researchers made a major breakthrough in cancer treatment last year.*
+### 📝 Kelime Detayları (2026-12-18)
+* **Kelime:** **Discipline**
+* **Anlamı:** Disiplin, hizaya getirmek
+* **Örnek Cümle:** *Success requires a high level of personal discipline and hard work.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
