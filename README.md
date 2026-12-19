@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Discipline** (Disiplin, hizaya getirmek)
+# 🎯 Günün Kelimesi: **Accelerate** (Hızlandırmak, ivme kazandırmak)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-18)
-* **Kelime:** **Discipline**
-* **Anlamı:** Disiplin, hizaya getirmek
-* **Örnek Cümle:** *Success requires a high level of personal discipline and hard work.*
+### 📝 Kelime Detayları (2026-12-19)
+* **Kelime:** **Accelerate**
+* **Anlamı:** Hızlandırmak, ivme kazandırmak
+* **Örnek Cümle:** *Exposure to the sun can accelerate the ageing process of the skin.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
