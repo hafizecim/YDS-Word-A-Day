@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Accelerate** (Hızlandırmak, ivme kazandırmak)
+# 🎯 Günün Kelimesi: **Apparent** (Açık, bariz, görünür)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-19)
-* **Kelime:** **Accelerate**
-* **Anlamı:** Hızlandırmak, ivme kazandırmak
-* **Örnek Cümle:** *Exposure to the sun can accelerate the ageing process of the skin.*
+### 📝 Kelime Detayları (2026-12-20)
+* **Kelime:** **Apparent**
+* **Anlamı:** Açık, bariz, görünür
+* **Örnek Cümle:** *It became apparent that the two sides would not reach an agreement.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
