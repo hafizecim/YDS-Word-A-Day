@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Annihilate** (Yok etmek, imha etmek)
+# 🎯 Günün Kelimesi: **Abundant** (Bol, bereketli)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-21)
-* **Kelime:** **Annihilate**
-* **Anlamı:** Yok etmek, imha etmek
-* **Örnek Cümle:** *The nuclear bomb has the potential to annihilate entire cities.*
+### 📝 Kelime Detayları (2026-12-22)
+* **Kelime:** **Abundant**
+* **Anlamı:** Bol, bereketli
+* **Örnek Cümle:** *The region is famous for its abundant natural resources.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
