@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Durable** (Dayanıklı, uzun ömürlü)
+# 🎯 Günün Kelimesi: **Deliberately** (Kasten, bilerek, planlı olarak)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-23)
-* **Kelime:** **Durable**
-* **Anlamı:** Dayanıklı, uzun ömürlü
-* **Örnek Cümle:** *Plastic is a very durable material that can last for centuries.*
+### 📝 Kelime Detayları (2026-12-24)
+* **Kelime:** **Deliberately**
+* **Anlamı:** Kasten, bilerek, planlı olarak
+* **Örnek Cümle:** *I believe that the fire was started deliberately.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
