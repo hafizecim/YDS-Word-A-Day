@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Deliberately** (Kasten, bilerek, planlı olarak)
+# 🎯 Günün Kelimesi: **Compensate** (Tanzim etmek, telafi etmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-24)
-* **Kelime:** **Deliberately**
-* **Anlamı:** Kasten, bilerek, planlı olarak
-* **Örnek Cümle:** *I believe that the fire was started deliberately.*
+### 📝 Kelime Detayları (2026-12-25)
+* **Kelime:** **Compensate**
+* **Anlamı:** Tanzim etmek, telafi etmek
+* **Örnek Cümle:** *Nothing can compensate for the loss of a loved one.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
