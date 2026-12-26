@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Compensate** (Tanzim etmek, telafi etmek)
+# 🎯 Günün Kelimesi: **Annihilate** (Yok etmek, imha etmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-25)
-* **Kelime:** **Compensate**
-* **Anlamı:** Tanzim etmek, telafi etmek
-* **Örnek Cümle:** *Nothing can compensate for the loss of a loved one.*
+### 📝 Kelime Detayları (2026-12-26)
+* **Kelime:** **Annihilate**
+* **Anlamı:** Yok etmek, imha etmek
+* **Örnek Cümle:** *The nuclear bomb has the potential to annihilate entire cities.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
