@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Annihilate** (Yok etmek, imha etmek)
+# 🎯 Günün Kelimesi: **Apparent** (Açık, bariz, görünür)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-26)
-* **Kelime:** **Annihilate**
-* **Anlamı:** Yok etmek, imha etmek
-* **Örnek Cümle:** *The nuclear bomb has the potential to annihilate entire cities.*
+### 📝 Kelime Detayları (2026-12-27)
+* **Kelime:** **Apparent**
+* **Anlamı:** Açık, bariz, görünür
+* **Örnek Cümle:** *It became apparent that the two sides would not reach an agreement.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
