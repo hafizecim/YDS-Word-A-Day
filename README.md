@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Crucial** (Çok önemli, kritik)
+# 🎯 Günün Kelimesi: **Barren** (Çorak, verimsiz, kısır)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-28)
-* **Kelime:** **Crucial**
-* **Anlamı:** Çok önemli, kritik
-* **Örnek Cümle:** *Diet and exercise play a crucial role in maintaining good health.*
+### 📝 Kelime Detayları (2026-12-29)
+* **Kelime:** **Barren**
+* **Anlamı:** Çorak, verimsiz, kısır
+* **Örnek Cümle:** *Few plants can grow in the barren soil of the desert.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
