@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Barren** (Çorak, verimsiz, kısır)
+# 🎯 Günün Kelimesi: **Diminish** (Azalmak, eksilmek, küçülmek)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-29)
-* **Kelime:** **Barren**
-* **Anlamı:** Çorak, verimsiz, kısır
-* **Örnek Cümle:** *Few plants can grow in the barren soil of the desert.*
+### 📝 Kelime Detayları (2026-12-30)
+* **Kelime:** **Diminish**
+* **Anlamı:** Azalmak, eksilmek, küçülmek
+* **Örnek Cümle:** *The threat of war began to diminish as peace talks progressed.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
