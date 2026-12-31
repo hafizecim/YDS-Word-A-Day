@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Diminish** (Azalmak, eksilmek, küçülmek)
+# 🎯 Günün Kelimesi: **Abruptly** (Aniden, dikkatsizce, birdenbire)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-30)
-* **Kelime:** **Diminish**
-* **Anlamı:** Azalmak, eksilmek, küçülmek
-* **Örnek Cümle:** *The threat of war began to diminish as peace talks progressed.*
+### 📝 Kelime Detayları (2026-12-31)
+* **Kelime:** **Abruptly**
+* **Anlamı:** Aniden, dikkatsizce, birdenbire
+* **Örnek Cümle:** *The bus came to an abrupt stop, making the passengers fall forward.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
