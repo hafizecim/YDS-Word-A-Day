@@ -1,11 +1,11 @@
-# 🎯 Günün Kelimesi: **Abruptly** (Aniden, dikkatsizce, birdenbire)
+# 🎯 Günün Kelimesi: **Deficient** (Eksik, yetersiz)
 
 ---
 
-### 📝 Kelime Detayları (2026-12-31)
-* **Kelime:** **Abruptly**
-* **Anlamı:** Aniden, dikkatsizce, birdenbire
-* **Örnek Cümle:** *The bus came to an abrupt stop, making the passengers fall forward.*
+### 📝 Kelime Detayları (2027-01-01)
+* **Kelime:** **Deficient**
+* **Anlamı:** Eksik, yetersiz
+* **Örnek Cümle:** *A diet deficient in calcium can lead to weak bones.*
 
 ---
 *Bu depo her gün otomatik olarak yeni bir YDS kelimesi ile güncellenmektedir.*
